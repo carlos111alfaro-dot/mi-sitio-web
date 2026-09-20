@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reto de Oraciones</title>
+
+    <link rel="stylesheet" href="oraciones.css">
+</head>
+
+<body>
+
+    <div class="juego-container">
+
+        <header class="encabezado">
+            <button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+
+            <h1>🙏 Reto de Oraciones</h1>
+
+            <p>
+                Demuestra cuánto conoces las oraciones de nuestra fe
+            </p>
+        </header>
+
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong id="puntos">0</strong>
+                <small>Puntos</small>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong id="vidas">3</strong>
+                <small>Vidas</small>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong id="racha">0</strong>
+                <small>Racha</small>
+            </div>
+
+            <div class="estadistica">
+                <span>⏱️</span>
+                <strong id="tiempo">120</strong>
+                <small>Segundos</small>
+            </div>
+
+        </section>
+
+
+        <div class="barra-tiempo">
+            <div id="barraTiempo"></div>
+        </div>
+
+
+        <section class="progreso">
+            <span id="numeroPregunta">Pregunta 1</span>
+
+            <div class="barra-progreso">
+                <div id="barraProgreso"></div>
+            </div>
+
+            <span id="totalPreguntas">/ 10</span>
+        </section>
+
+
+        <main class="pregunta-container">
+
+            <div class="tipo-pregunta" id="tipoPregunta">
+                🙏 ORACIÓN
+            </div>
+
+            <h2 id="pregunta">
+                Preparando pregunta...
+            </h2>
+
+            <div id="respuestas" class="respuestas"></div>
+
+            <div id="mensaje" class="mensaje"></div>
+
+        </main>
+
+
+        <section id="resultado" class="resultado oculto">
+
+            <div class="trofeo">🏆</div>
+
+            <h2>¡Reto terminado!</h2>
+
+            <p id="mensajeFinal"></p>
+
+            <div class="resultado-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong id="puntosFinal">0</strong>
+                    <small>Puntos</small>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong id="correctasFinal">0</strong>
+                    <small>Correctas</small>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong id="rachaFinal">0</strong>
+                    <small>Mejor racha</small>
+                </div>
+
+            </div>
+
+            <div class="botones-finales">
+
+                <button onclick="reiniciarJuego()" class="btn-reintentar">
+                    🔄 Jugar otra vez
+                </button>
+
+                <button onclick="volverMenu()" class="btn-menu">
+                    🏠 Volver al menú
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+    <script src="../progreso.js"></script>
+    <script src="oraciones.js"></script>
+
+</body>
+</html>

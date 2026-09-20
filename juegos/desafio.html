@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Final - Catequesis</title>
+    <link rel="stylesheet" href="desafio.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <header class="encabezado">
+            <div>
+                <h1>🏆 Desafío Final</h1>
+                <p>La gran prueba de Catequesis</p>
+            </div>
+
+            <button class="btn-menu" onclick="volverMenu()">
+                🏠 Menú
+            </button>
+        </header>
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong id="puntos">0</strong>
+                <small>Puntos</small>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong id="vidas">3</strong>
+                <small>Vidas</small>
+            </div>
+
+            <div class="estadistica">
+                <span>🏅</span>
+                <strong id="nivel">1</strong>
+                <small>Nivel</small>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong id="racha">0</strong>
+                <small>Racha</small>
+            </div>
+
+        </section>
+
+        <div class="progreso-contenedor">
+            <div class="progreso-texto">
+                <span id="progresoTexto">Pregunta 1 de 20</span>
+                <span id="categoria">Catequesis</span>
+            </div>
+
+            <div class="barra">
+                <div id="barraProgreso"></div>
+            </div>
+        </div>
+
+        <main id="juego">
+
+            <div class="tarjeta-pregunta">
+
+                <div class="nivel-indicador">
+                    🏆 NIVEL <span id="nivelPregunta">1</span>
+                </div>
+
+                <div class="temporizador">
+                    ⏱️ <span id="tiempo">15</span>s
+                </div>
+
+                <h2 id="pregunta">
+                    Preparando el desafío...
+                </h2>
+
+                <div id="respuestas" class="respuestas"></div>
+
+                <div id="mensaje" class="mensaje"></div>
+
+            </div>
+
+        </main>
+
+        <section id="pantallaFinal" class="pantalla-final oculto">
+
+            <div class="trofeo">🏆</div>
+
+            <h2>¡Desafío Final completado!</h2>
+
+            <p id="mensajeFinal">
+                Has terminado la gran prueba de Catequesis.
+            </p>
+
+            <div class="resultado">
+
+                <div>
+                    <span>⭐</span>
+                    <strong id="puntosFinal">0</strong>
+                    <small>Puntos</small>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong id="correctasFinal">0</strong>
+                    <small>Correctas</small>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong id="rachaFinal">0</strong>
+                    <small>Mejor racha</small>
+                </div>
+
+            </div>
+
+            <div id="logros" class="logros"></div>
+
+            <div class="botones-final">
+                <button onclick="reiniciarJuego()" class="btn-principal">
+                    🔄 Volver a jugar
+                </button>
+
+                <button onclick="volverMenu()" class="btn-secundario">
+                    🏠 Volver al menú
+                </button>
+            </div>
+
+        </section>
+
+    </div>
+    <script src="../progreso.js"></script>
+    <script src="desafio.js"></script>
+</body>
+</html>

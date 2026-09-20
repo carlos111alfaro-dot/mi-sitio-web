@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Los 7 Sacramentos</title>
+
+    <link rel="stylesheet" href="sacramentos.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- ENCABEZADO -->
+
+        <header class="encabezado">
+
+            <a href="../index.html" class="btn-volver">
+                ⬅ Menú
+            </a>
+
+            <h1>✝️ Los 7 Sacramentos</h1>
+
+            <p>
+                ¡Clasifica cada sacramento en el grupo correcto!
+            </p>
+
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong>Puntos</strong>
+                <b id="puntos">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong>Vidas</strong>
+                <b id="vidas">3</b>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong>Combo</strong>
+                <b id="combo">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>⏱️</span>
+                <strong>Tiempo</strong>
+                <b id="tiempo">90</b>
+            </div>
+
+        </section>
+
+
+        <!-- INSTRUCCIONES -->
+
+        <section class="instrucciones">
+
+            <h2>🎯 ¿Cómo jugar?</h2>
+
+            <p>
+                Lee la tarjeta del sacramento y arrástrala
+                hasta la categoría correspondiente.
+            </p>
+
+            <p>
+                📱 Si estás en celular, toca primero la tarjeta
+                y después toca la categoría.
+            </p>
+
+            <p>
+                ✅ Correcto = puntos y combo.
+                ❌ Incorrecto = pierdes una vida.
+            </p>
+
+        </section>
+
+
+        <!-- SACRAMENTOS -->
+
+        <h2 class="titulo-seccion">
+            🃏 Sacramentos
+        </h2>
+
+        <section id="zonaSacramentos" class="zona-sacramentos">
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+
+        <h2 class="titulo-seccion">
+            📚 Clasifica los Sacramentos
+        </h2>
+
+        <section class="categorias">
+
+
+            <!-- INICIACIÓN -->
+
+            <div class="categoria"
+                 data-categoria="iniciacion">
+
+                <div class="categoria-icono">
+                    💧
+                </div>
+
+                <h2>
+                    Iniciación cristiana
+                </h2>
+
+                <p>
+                    Nos incorporan y fortalecen
+                    en la vida cristiana.
+                </p>
+
+            </div>
+
+
+            <!-- SANACIÓN -->
+
+            <div class="categoria"
+                 data-categoria="sanacion">
+
+                <div class="categoria-icono">
+                    ❤️
+                </div>
+
+                <h2>
+                    Sanación
+                </h2>
+
+                <p>
+                    Ofrecen gracia y ayuda
+                    en momentos de necesidad.
+                </p>
+
+            </div>
+
+
+            <!-- SERVICIO -->
+
+            <div class="categoria"
+                 data-categoria="servicio">
+
+                <div class="categoria-icono">
+                    🤝
+                </div>
+
+                <h2>
+                    Servicio y comunidad
+                </h2>
+
+                <p>
+                    Están orientados al servicio
+                    y a la comunidad.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE -->
+
+        <div id="mensaje" class="mensaje">
+
+            🎮 Selecciona un sacramento
+            para comenzar.
+
+        </div>
+
+
+        <!-- RESULTADO -->
+
+        <section id="resultado"
+                 class="resultado oculto">
+
+            <div class="resultado-icono">
+                🏆
+            </div>
+
+            <h2>
+                ¡Juego terminado!
+            </h2>
+
+            <p id="mensajeFinal"></p>
+
+
+            <div class="resultados-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong>Puntos</strong>
+                    <b id="puntosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong>Aciertos</strong>
+                    <b id="aciertosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong>Mejor combo</strong>
+                    <b id="comboFinal">0</b>
+                </div>
+
+            </div>
+
+
+            <div class="botones-final">
+
+                <button
+                    onclick="reiniciarJuego()"
+                    class="btn-reiniciar">
+
+                    🔄 Jugar nuevamente
+
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="btn-menu">
+
+                    🏠 Volver al menú
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="sacramentos.js"></script>
+
+</body>
+
+</html>

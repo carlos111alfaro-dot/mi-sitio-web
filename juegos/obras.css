@@ -1,0 +1,628 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #386641,
+            #6a994e,
+            #a7c957
+        );
+
+    min-height: 100vh;
+
+    padding: 20px;
+
+    color: #222;
+}
+
+
+.contenedor {
+
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.2);
+
+    position: relative;
+}
+
+
+.encabezado h1 {
+
+    color: #386641;
+
+    margin-bottom: 10px;
+}
+
+
+.encabezado p {
+
+    color: #555;
+
+    font-size: 17px;
+}
+
+
+.btn-volver {
+
+    position: absolute;
+
+    left: 20px;
+
+    top: 20px;
+
+    text-decoration: none;
+
+    background: #386641;
+
+    color: white;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+}
+
+
+/* =====================================
+   ESTADÍSTICAS
+===================================== */
+
+.estadisticas {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+.estadistica {
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15);
+}
+
+
+.estadistica span {
+
+    font-size: 25px;
+}
+
+
+.estadistica strong {
+
+    display: block;
+
+    color: #555;
+
+    margin: 5px 0;
+}
+
+
+.estadistica b {
+
+    font-size: 25px;
+
+    color: #386641;
+}
+
+
+/* =====================================
+   INSTRUCCIONES
+===================================== */
+
+.instrucciones {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15);
+}
+
+
+.instrucciones h2 {
+
+    color: #386641;
+
+    margin-bottom: 10px;
+}
+
+
+.instrucciones p {
+
+    margin: 7px 0;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   PROGRESO
+===================================== */
+
+.progreso {
+
+    background: white;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+.progreso-texto {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+
+    color: #386641;
+
+    font-weight: bold;
+}
+
+
+.barra {
+
+    width: 100%;
+
+    height: 15px;
+
+    background: #e9ecef;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.barra-relleno {
+
+    width: 0%;
+
+    height: 100%;
+
+    background: #386641;
+
+    transition: width 0.4s;
+}
+
+
+/* =====================================
+   TIPO DE OBRA
+===================================== */
+
+.tipo-obra {
+
+    width: fit-content;
+
+    margin: 20px auto;
+
+    padding: 10px 20px;
+
+    border-radius: 20px;
+
+    background: white;
+
+    color: #386641;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15);
+}
+
+
+/* =====================================
+   SITUACIÓN
+===================================== */
+
+.situacion {
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.2);
+}
+
+
+.situacion-icono {
+
+    font-size: 65px;
+
+    margin-bottom: 10px;
+}
+
+
+.situacion h2 {
+
+    color: #386641;
+
+    margin-bottom: 15px;
+
+    font-size: 28px;
+}
+
+
+.situacion p {
+
+    font-size: 21px;
+
+    line-height: 1.6;
+
+    color: #333;
+}
+
+
+/* =====================================
+   RESPUESTAS
+===================================== */
+
+.respuestas {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+.respuesta {
+
+    border: none;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    color: #386641;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15);
+
+    transition: 0.25s;
+}
+
+
+.respuesta:hover {
+
+    transform:
+        translateY(-5px);
+
+    background: #f0f8ed;
+}
+
+
+.respuesta.correcta {
+
+    background: #d8f3dc;
+
+    border: 3px solid #2a9d8f;
+}
+
+
+.respuesta.incorrecta {
+
+    background: #ffe5e5;
+
+    border: 3px solid #e63946;
+}
+
+
+/* =====================================
+   MENSAJE
+===================================== */
+
+.mensaje {
+
+    min-height: 50px;
+
+    background: white;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   RESULTADO
+===================================== */
+
+.resultado {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.25);
+
+    margin-top: 25px;
+}
+
+
+.resultado-icono {
+
+    font-size: 70px;
+}
+
+
+.resultado h2 {
+
+    color: #386641;
+
+    margin: 10px 0;
+}
+
+
+.resultado p {
+
+    margin: 10px 0 20px;
+
+    font-size: 18px;
+}
+
+
+.resultados-datos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin: 20px 0;
+}
+
+
+.resultados-datos div {
+
+    background: #f0f8ed;
+
+    padding: 15px;
+
+    border-radius: 15px;
+}
+
+
+.resultados-datos span {
+
+    display: block;
+
+    font-size: 30px;
+}
+
+
+.resultados-datos strong {
+
+    display: block;
+
+    margin: 5px;
+}
+
+
+.resultados-datos b {
+
+    font-size: 25px;
+
+    color: #386641;
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.botones-final {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+.botones-final button {
+
+    border: none;
+
+    padding: 14px 20px;
+
+    border-radius: 12px;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+.btn-reiniciar {
+
+    background: #386641;
+}
+
+
+.btn-menu {
+
+    background: #2a9d8f;
+}
+
+
+.botones-final button:hover {
+
+    transform:
+        scale(1.05);
+}
+
+
+/* =====================================
+   OCULTO
+===================================== */
+
+.oculto {
+
+    display: none;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+
+    body {
+
+        padding: 10px;
+    }
+
+
+    .estadisticas {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .respuestas {
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .btn-volver {
+
+        position: static;
+
+        display: inline-block;
+
+        margin-bottom: 15px;
+    }
+
+
+    .situacion {
+
+        padding: 25px 15px;
+    }
+
+
+    .situacion p {
+
+        font-size: 18px;
+    }
+
+
+    .resultados-datos {
+
+        grid-template-columns:
+            1fr;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .encabezado h1 {
+
+        font-size: 23px;
+    }
+
+}

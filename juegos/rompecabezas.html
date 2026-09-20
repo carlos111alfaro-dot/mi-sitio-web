@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Rompecabezas de Catequesis</title>
+
+    <link
+        rel="stylesheet"
+        href="rompecabezas.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="juego">
+
+        <!-- ENCABEZADO -->
+
+        <header class="encabezado">
+
+            <button
+                class="btn-volver"
+                onclick="volverMenu()"
+            >
+                ⬅️ Menú
+            </button>
+
+            <div class="icono">
+                🧩
+            </div>
+
+            <h1>
+                Rompecabezas de Catequesis
+            </h1>
+
+            <p>
+                ¡Arma la imagen y descubre quién es!
+            </p>
+
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+
+                <span>⭐</span>
+
+                <strong id="puntos">
+                    0
+                </strong>
+
+                <small>
+                    Puntos
+                </small>
+
+            </div>
+
+
+            <div class="estadistica">
+
+                <span>❤️</span>
+
+                <strong id="vidas">
+                    3
+                </strong>
+
+                <small>
+                    Vidas
+                </small>
+
+            </div>
+
+
+            <div class="estadistica">
+
+                <span>🧩</span>
+
+                <strong id="piezas">
+                    0
+                </strong>
+
+                <small>
+                    Piezas
+                </small>
+
+            </div>
+
+
+            <div class="estadistica">
+
+                <span>🏆</span>
+
+                <strong id="nivel">
+                    1
+                </strong>
+
+                <small>
+                    Nivel
+                </small>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN -->
+
+        <section class="informacion">
+
+            <div>
+
+                <span>
+                    ⏱️ Tiempo
+                </span>
+
+                <strong id="tiempo">
+                    120
+                </strong>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    🖼️ Imagen
+                </span>
+
+                <strong id="nombreImagen">
+                    Preparando...
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- BARRA DE TIEMPO -->
+
+        <div class="barra-tiempo">
+
+            <div id="barraTiempo"></div>
+
+        </div>
+
+
+        <!-- TABLERO -->
+
+        <main
+            id="zonaJuego"
+            class="zona-juego"
+        >
+
+            <div class="titulo-tablero">
+
+                <span>
+                    🧩 Arrastra las piezas
+                </span>
+
+                <span id="contadorPiezas">
+                    0 / 0
+                </span>
+
+            </div>
+
+
+            <div
+                id="tablero"
+                class="tablero"
+            >
+            </div>
+
+
+            <div
+                id="bancoPiezas"
+                class="banco-piezas"
+            >
+            </div>
+
+
+            <div
+                id="mensaje"
+                class="mensaje"
+            >
+            </div>
+
+
+            <div class="controles">
+
+                <button
+                    onclick="mezclarPiezas()"
+                    class="btn-mezclar"
+                >
+                    🔀 Mezclar
+                </button>
+
+                <button
+                    onclick="mostrarAyuda()"
+                    class="btn-ayuda"
+                >
+                    💡 Ayuda
+                </button>
+
+            </div>
+
+        </main>
+
+
+        <!-- RESULTADO -->
+
+        <section
+            id="resultado"
+            class="resultado oculto"
+        >
+
+            <div class="trofeo">
+                🏆
+            </div>
+
+            <h2>
+                ¡Rompecabezas completado!
+            </h2>
+
+            <p id="mensajeFinal">
+            </p>
+
+
+            <div class="resultado-datos">
+
+                <div>
+
+                    <span>
+                        ⭐
+                    </span>
+
+                    <strong id="puntosFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Puntos
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        🧩
+                    </span>
+
+                    <strong id="piezasFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Piezas
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        🏆
+                    </span>
+
+                    <strong id="nivelFinal">
+                        1
+                    </strong>
+
+                    <small>
+                        Nivel
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="botones-finales">
+
+                <button
+                    onclick="reiniciarJuego()"
+                    class="btn-reintentar"
+                >
+                    🔄 Jugar otra vez
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="btn-menu"
+                >
+                    🏠 Menú principal
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="rompecabezas.js"></script>
+
+</body>
+
+</html>

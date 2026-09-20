@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef4ff,
+            #ffffff,
+            #fff5df
+        );
+
+    color: #222;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.encabezado {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    padding: 30px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4b2aad,
+            #7354d6
+        );
+
+    color: white;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+
+.logo {
+
+    width: 75px;
+
+    height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 42px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+
+.encabezado h1 {
+
+    font-size: 36px;
+
+    margin-bottom: 5px;
+}
+
+
+.encabezado p {
+
+    font-size: 17px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================
+   JUGADOR
+========================= */
+
+.jugador {
+
+    max-width: 850px;
+
+    margin: 25px auto;
+
+    padding: 15px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+.dato {
+
+    background: white;
+
+    width: 180px;
+
+    padding: 15px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.1);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.dato span {
+
+    font-size: 27px;
+}
+
+
+.dato strong {
+
+    font-size: 25px;
+
+    color: #4b2aad;
+}
+
+
+.dato small {
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   TÍTULO
+========================= */
+
+main {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 20px;
+}
+
+
+main h2 {
+
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+
+    color: #352080;
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.contenedor-juegos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px, 1fr)
+        );
+
+    gap: 25px;
+}
+
+
+.tarjeta {
+
+    border: none;
+
+    background: white;
+
+    border-radius: 22px;
+
+    padding: 25px;
+
+    cursor: pointer;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.12);
+
+    transition:
+        transform 0.25s,
+        box-shadow 0.25s;
+}
+
+
+.tarjeta:hover {
+
+    transform:
+        translateY(-8px)
+        scale(1.02);
+
+    box-shadow:
+        0 15px 30px rgba(0,0,0,0.2);
+}
+
+
+.icono {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+
+.tarjeta h3 {
+
+    font-size: 21px;
+
+    margin-bottom: 10px;
+
+    color: #352080;
+}
+
+
+.tarjeta p {
+
+    color: #666;
+
+    min-height: 45px;
+
+    line-height: 1.4;
+}
+
+
+.jugar {
+
+    display: inline-block;
+
+    margin-top: 18px;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    background: #5b36c9;
+
+    color: white;
+
+    font-weight: bold;
+}
+
+
+.desafio {
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff2b8,
+            #ffffff
+        );
+
+    border: 3px solid #e8b800;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    text-align: center;
+
+    margin-top: 40px;
+
+    padding: 25px;
+
+    background: #352080;
+
+    color: white;
+}
+
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 600px) {
+
+    .encabezado {
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+
+    .encabezado h1 {
+
+        font-size: 28px;
+    }
+
+
+    .jugador {
+
+        gap: 10px;
+    }
+
+
+    .dato {
+
+        width: 100px;
+
+        padding: 10px;
+    }
+
+
+    .dato strong {
+
+        font-size: 20px;
+    }
+
+}

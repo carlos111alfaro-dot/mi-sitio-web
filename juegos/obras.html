@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Misión: Obras de Misericordia</title>
+
+    <link rel="stylesheet" href="obras.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- ENCABEZADO -->
+
+        <header class="encabezado">
+
+            <a href="../index.html" class="btn-volver">
+                ⬅ Menú
+            </a>
+
+            <h1>🤲 Misión: Obras de Misericordia</h1>
+
+            <p>
+                ¡Demuestra cuánto conoces las Obras de Misericordia!
+            </p>
+
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong>Puntos</strong>
+                <b id="puntos">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong>Vidas</strong>
+                <b id="vidas">3</b>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong>Combo</strong>
+                <b id="combo">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>⏱️</span>
+                <strong>Tiempo</strong>
+                <b id="tiempo">120</b>
+            </div>
+
+        </section>
+
+
+        <!-- INSTRUCCIONES -->
+
+        <section class="instrucciones">
+
+            <h2>🎯 ¿Cómo jugar?</h2>
+
+            <p>
+                Lee la situación que aparece en pantalla.
+            </p>
+
+            <p>
+                Después elige la Obra de Misericordia que
+                corresponde.
+            </p>
+
+            <p>
+                📱 ¡También funciona tocando las respuestas
+                desde el celular!
+            </p>
+
+        </section>
+
+
+        <!-- PROGRESO -->
+
+        <section class="progreso">
+
+            <div class="progreso-texto">
+
+                <span>
+                    Misión
+                </span>
+
+                <span>
+                    <b id="numeroPregunta">1</b>
+                    /
+                    <b id="totalPreguntas">14</b>
+                </span>
+
+            </div>
+
+            <div class="barra">
+
+                <div
+                    id="barraProgreso"
+                    class="barra-relleno">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TIPO -->
+
+        <div
+            id="tipoObra"
+            class="tipo-obra">
+        </div>
+
+
+        <!-- SITUACIÓN -->
+
+        <section class="situacion">
+
+            <div class="situacion-icono">
+                🤔
+            </div>
+
+            <h2>
+                ¿Qué harías?
+            </h2>
+
+            <p id="pregunta">
+            </p>
+
+        </section>
+
+
+        <!-- RESPUESTAS -->
+
+        <section
+            id="respuestas"
+            class="respuestas">
+        </section>
+
+
+        <!-- MENSAJE -->
+
+        <div
+            id="mensaje"
+            class="mensaje">
+        </div>
+
+
+        <!-- RESULTADO -->
+
+        <section
+            id="resultado"
+            class="resultado oculto">
+
+            <div class="resultado-icono">
+                🏆
+            </div>
+
+            <h2>
+                ¡Misión terminada!
+            </h2>
+
+            <p id="mensajeFinal"></p>
+
+
+            <div class="resultados-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong>Puntos</strong>
+                    <b id="puntosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong>Aciertos</strong>
+                    <b id="aciertosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong>Mejor combo</strong>
+                    <b id="comboFinal">0</b>
+                </div>
+
+            </div>
+
+
+            <div class="botones-final">
+
+                <button
+                    onclick="reiniciarJuego()"
+                    class="btn-reiniciar">
+
+                    🔄 Nueva misión
+
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="btn-menu">
+
+                    🏠 Volver al menú
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="obras.js"></script>
+
+</body>
+
+</html>

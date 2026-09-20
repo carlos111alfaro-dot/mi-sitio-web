@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Juego de Memoria</title>
+
+    <link
+        rel="stylesheet"
+        href="../estilos.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="memoria.css"
+    >
+
+</head>
+
+<body>
+    <div class="juego">
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+        <button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+
+        <div class="logo">
+            🧠
+        </div>
+
+        <div>
+
+            <h1>
+                Juego de Memoria
+            </h1>
+
+            <p>
+                ¡Encuentra todas las parejas! 🎯
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- MARCADORES -->
+
+    <section class="panel-memoria">
+
+        <div class="dato-memoria">
+
+            <span>⭐</span>
+
+            <strong id="puntos">
+                0
+            </strong>
+
+            <small>
+                Puntos
+            </small>
+
+        </div>
+
+
+        <div class="dato-memoria">
+
+            <span>🎯</span>
+
+            <strong id="movimientos">
+                0
+            </strong>
+
+            <small>
+                Movimientos
+            </small>
+
+        </div>
+
+
+        <div class="dato-memoria">
+
+            <span>⏱️</span>
+
+            <strong id="tiempo">
+                60
+            </strong>
+
+            <small>
+                Segundos
+            </small>
+
+        </div>
+
+
+        <div class="dato-memoria">
+
+            <span>🃏</span>
+
+            <strong id="parejas">
+                0/6
+            </strong>
+
+            <small>
+                Parejas
+            </small>
+
+        </div>
+
+    </section>
+
+
+    <!-- TABLERO -->
+
+    <main class="zona-memoria">
+
+        <div
+            id="tablero"
+            class="tablero"
+        ></div>
+
+
+        <!-- MENSAJE -->
+
+        <div
+            id="mensaje"
+            class="mensaje-memoria"
+        >
+            ¡Encuentra las parejas!
+        </div>
+
+
+        <!-- RESULTADO -->
+
+        <section
+            id="resultado"
+            class="resultado-memoria oculto"
+        >
+
+            <div class="trofeo">
+                🏆
+            </div>
+
+            <h2>
+                ¡Felicidades!
+            </h2>
+
+            <p id="mensajeFinal">
+                ¡Has encontrado todas las parejas!
+            </p>
+
+
+            <div class="resultado-memoria-datos">
+
+                <div>
+
+                    ⭐
+
+                    <strong id="puntosFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Puntos
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    🎯
+
+                    <strong id="movimientosFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Movimientos
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    ⏱️
+
+                    <strong id="tiempoFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Tiempo
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="botones-finales">
+
+                <button
+                    onclick="reiniciarMemoria()"
+                    class="boton-principal"
+                >
+                    🔄 Jugar nuevamente
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="boton-secundario"
+                >
+                    🏠 Menú principal
+                </button>
+
+            </div>
+
+        </section>
+    </div>
+    </main>
+
+    <script src="../progreso.js"></script>
+    <script src="memoria.js"></script>
+
+</body>
+
+</html>

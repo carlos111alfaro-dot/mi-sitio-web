@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Los 7 Dones del Espíritu Santo</title>
+
+    <link rel="stylesheet" href="espiritu.css">
+</head>
+
+<body>
+    
+
+    <div class="contenedor">
+
+        <header class="encabezado">
+            <button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+            <a href="../index.html" class="btn-volver">⬅ Menú</a>
+
+            <h1>🔥 Los 7 Dones del Espíritu Santo</h1>
+
+            <p>
+                ¡Clasifica cada desafío en el Don del Espíritu Santo correcto!
+            </p>
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong>Puntos</strong>
+                <b id="puntos">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong>Vidas</strong>
+                <b id="vidas">3</b>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong>Combo</strong>
+                <b id="combo">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>⏱️</span>
+                <strong>Tiempo</strong>
+                <b id="tiempo">90</b>
+            </div>
+
+        </section>
+
+
+        <!-- INSTRUCCIONES -->
+        <section class="instrucciones">
+
+            <h2>🎯 ¿Cómo jugar?</h2>
+
+            <p>
+                Lee cada tarjeta y arrástrala hasta el Don del Espíritu Santo
+                que corresponda.
+            </p>
+
+            <p>
+                📱 En celular: toca una tarjeta y después toca el Don correcto.
+            </p>
+
+            <p>
+                ✅ Respuesta correcta: ganas puntos.
+                ❌ Respuesta incorrecta: pierdes una vida.
+            </p>
+
+        </section>
+
+
+        <!-- CARTAS -->
+        <section>
+
+            <h2 class="titulo-seccion">🃏 Desafíos</h2>
+
+            <div id="zonaCartas" class="zona-cartas">
+                <!-- Las tarjetas aparecen mediante JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- DONES -->
+        <section>
+
+            <h2 class="titulo-seccion">🕊️ Los 7 Dones</h2>
+
+            <div id="zonaDones" class="zona-dones">
+
+                <div class="zona-don" data-id="sabiduria">
+                    <div class="icono-don">🧠</div>
+                    <h3>Sabiduría</h3>
+                    <p>Valorar las cosas desde la fe.</p>
+                </div>
+
+                <div class="zona-don" data-id="entendimiento">
+                    <div class="icono-don">💡</div>
+                    <h3>Entendimiento</h3>
+                    <p>Comprender mejor la fe.</p>
+                </div>
+
+                <div class="zona-don" data-id="consejo">
+                    <div class="icono-don">🧭</div>
+                    <h3>Consejo</h3>
+                    <p>Elegir el camino correcto.</p>
+                </div>
+
+                <div class="zona-don" data-id="fortaleza">
+                    <div class="icono-don">💪</div>
+                    <h3>Fortaleza</h3>
+                    <p>Ser valientes para hacer el bien.</p>
+                </div>
+
+                <div class="zona-don" data-id="ciencia">
+                    <div class="icono-don">🔎</div>
+                    <h3>Ciencia</h3>
+                    <p>Reconocer a Dios en la creación.</p>
+                </div>
+
+                <div class="zona-don" data-id="piedad">
+                    <div class="icono-don">❤️</div>
+                    <h3>Piedad</h3>
+                    <p>Amar a Dios y al prójimo.</p>
+                </div>
+
+                <div class="zona-don" data-id="temor">
+                    <div class="icono-don">🙏</div>
+                    <h3>Temor de Dios</h3>
+                    <p>Respetar y amar a Dios.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE -->
+        <div id="mensaje" class="mensaje">
+            Selecciona una tarjeta para comenzar. 🎮
+        </div>
+
+
+        <!-- RESULTADO -->
+        <section id="resultado" class="resultado oculto">
+
+            <div class="resultado-icono">🏆</div>
+
+            <h2>¡Juego terminado!</h2>
+
+            <p id="mensajeFinal"></p>
+
+            <div class="resultados-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong>Puntos</strong>
+                    <b id="puntosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong>Aciertos</strong>
+                    <b id="aciertosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong>Mejor combo</strong>
+                    <b id="comboFinal">0</b>
+                </div>
+
+            </div>
+
+            <div class="botones-final">
+
+                <button onclick="reiniciarJuego()" class="btn-reiniciar">
+                    🔄 Jugar nuevamente
+                </button>
+
+                <button onclick="volverMenu()" class="btn-menu">
+                    🏠 Volver al menú
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="espiritu.js"></script>
+
+</body>
+</html>

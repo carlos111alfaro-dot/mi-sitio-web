@@ -1,0 +1,457 @@
+body {
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e8f1ff,
+            #ffffff,
+            #fff7df
+        );
+
+}
+
+
+/* =========================
+   PANEL DE INFORMACIÓN
+========================= */
+
+.panel-juego {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    padding: 20px;
+
+}
+
+
+.dato-juego {
+
+    width: 140px;
+
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.12);
+
+}
+
+
+.dato-juego span {
+
+    font-size: 24px;
+
+}
+
+
+.dato-juego strong {
+
+    display: block;
+
+    font-size: 23px;
+
+    color: #4b2aad;
+
+}
+
+
+.dato-juego small {
+
+    color: #777;
+
+}
+
+
+/* =========================
+   ZONA DEL JUEGO
+========================= */
+
+.zona-juego {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+
+.tarjeta-pregunta {
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+/* =========================
+   PROGRESO
+========================= */
+
+.progreso {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-weight: bold;
+
+    color: #5b36c9;
+
+}
+
+
+.barra {
+
+    width: 100%;
+
+    height: 10px;
+
+    background: #e5e5e5;
+
+    border-radius: 20px;
+
+    margin: 12px 0 25px;
+
+    overflow: hidden;
+
+}
+
+
+.barra-progreso {
+
+    width: 10%;
+
+    height: 100%;
+
+    background: #5b36c9;
+
+    transition: width 0.4s;
+
+}
+
+
+/* =========================
+   PREGUNTA
+========================= */
+
+.emoji-pregunta {
+
+    text-align: center;
+
+    font-size: 60px;
+
+    margin: 10px;
+}
+
+
+#pregunta {
+
+    text-align: center;
+
+    font-size: 27px;
+
+    margin: 20px 0 30px;
+
+}
+
+
+/* =========================
+   OPCIONES
+========================= */
+
+.opciones {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+}
+
+
+.opcion {
+
+    border: 3px solid #e2e2e2;
+
+    background: #fafafa;
+
+    border-radius: 15px;
+
+    padding: 18px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s,
+        background 0.2s,
+        border 0.2s;
+
+}
+
+
+.opcion:hover {
+
+    transform: scale(1.02);
+
+    border-color: #5b36c9;
+
+    background: #f2efff;
+
+}
+
+
+.opcion.correcta {
+
+    background: #d8ffd8;
+
+    border-color: #22a522;
+
+}
+
+
+.opcion.incorrecta {
+
+    background: #ffdada;
+
+    border-color: #d62828;
+
+}
+
+
+.opcion:disabled {
+
+    cursor: not-allowed;
+
+}
+
+
+/* =========================
+   MENSAJE
+========================= */
+
+.mensaje {
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    min-height: 30px;
+
+    margin-top: 20px;
+
+}
+
+
+/* =========================
+   RESULTADO
+========================= */
+
+.resultado {
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+.oculto {
+
+    display: none;
+
+}
+
+
+.trofeo {
+
+    font-size: 80px;
+
+}
+
+
+.resultado h2 {
+
+    color: #4b2aad;
+
+    font-size: 32px;
+
+}
+
+
+.resultado-datos {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    margin: 30px 0;
+
+    flex-wrap: wrap;
+
+}
+
+
+.resultado-datos div {
+
+    width: 130px;
+
+    padding: 15px;
+
+    background: #f5f5f5;
+
+    border-radius: 15px;
+
+    font-size: 25px;
+
+}
+
+
+.resultado-datos strong {
+
+    display: block;
+
+    color: #4b2aad;
+
+}
+
+
+.resultado-datos small {
+
+    font-size: 13px;
+
+    color: #666;
+
+}
+
+
+/* =========================
+   BOTONES
+========================= */
+
+.botones-finales {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.boton-principal,
+.boton-secundario {
+
+    border: none;
+
+    padding: 15px 25px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+.boton-principal {
+
+    background: #5b36c9;
+
+    color: white;
+
+}
+
+
+.boton-secundario {
+
+    background: #e8e8e8;
+
+    color: #333;
+
+}
+
+
+.boton-principal:hover,
+.boton-secundario:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 650px) {
+
+    .opciones {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .tarjeta-pregunta {
+
+        padding: 20px;
+
+    }
+
+
+    #pregunta {
+
+        font-size: 22px;
+
+    }
+
+
+    .dato-juego {
+
+        width: 110px;
+
+    }
+
+}

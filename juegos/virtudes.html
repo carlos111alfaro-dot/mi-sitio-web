@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Virtudes y Pecados Capitales</title>
+
+    <link rel="stylesheet" href="virtudes.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- ENCABEZADO -->
+
+        <header class="encabezado">
+
+            <a href="../index.html" class="btn-volver">
+                ⬅ Menú
+            </a>
+
+            <h1>😇 Virtudes y Pecados</h1>
+
+            <p>
+                ¡Clasifica cada tarjeta en el grupo correcto!
+            </p>
+
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong>Puntos</strong>
+                <b id="puntos">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong>Vidas</strong>
+                <b id="vidas">3</b>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong>Combo</strong>
+                <b id="combo">0</b>
+            </div>
+
+            <div class="estadistica">
+                <span>⏱️</span>
+                <strong>Tiempo</strong>
+                <b id="tiempo">90</b>
+            </div>
+
+        </section>
+
+
+        <!-- INSTRUCCIONES -->
+
+        <section class="instrucciones">
+
+            <h2>🎯 ¿Cómo jugar?</h2>
+
+            <p>
+                Lee cada tarjeta y arrástrala hasta el grupo
+                al que pertenece.
+            </p>
+
+            <p>
+                📱 En celular: toca una tarjeta y después toca
+                el grupo correspondiente.
+            </p>
+
+            <p>
+                ✅ Correcto = ganas puntos y aumentas tu combo.
+                ❌ Incorrecto = pierdes una vida.
+            </p>
+
+        </section>
+
+
+        <!-- TARJETAS -->
+
+        <h2 class="titulo-seccion">
+            🃏 Tarjetas
+        </h2>
+
+        <section
+            id="zonaTarjetas"
+            class="zona-tarjetas">
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+
+        <h2 class="titulo-seccion">
+            📚 Clasifica correctamente
+        </h2>
+
+        <section class="categorias">
+
+
+            <!-- VIRTUDES TEOLOGALES -->
+
+            <div
+                class="categoria"
+                data-categoria="teologal">
+
+                <div class="icono-categoria">
+                    💙
+                </div>
+
+                <h2>
+                    Virtudes Teologales
+                </h2>
+
+                <p>
+                    Fe, Esperanza y Caridad.
+                </p>
+
+            </div>
+
+
+            <!-- VIRTUDES CARDINALES -->
+
+            <div
+                class="categoria"
+                data-categoria="cardinal">
+
+                <div class="icono-categoria">
+                    🟢
+                </div>
+
+                <h2>
+                    Virtudes Cardinales
+                </h2>
+
+                <p>
+                    Prudencia, Justicia,
+                    Fortaleza y Templanza.
+                </p>
+
+            </div>
+
+
+            <!-- PECADOS -->
+
+            <div
+                class="categoria"
+                data-categoria="pecado">
+
+                <div class="icono-categoria">
+                    🔴
+                </div>
+
+                <h2>
+                    Pecados Capitales
+                </h2>
+
+                <p>
+                    Soberbia, Avaricia, Lujuria,
+                    Ira, Gula, Envidia y Pereza.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE -->
+
+        <div id="mensaje" class="mensaje">
+
+            🎮 Selecciona una tarjeta para comenzar.
+
+        </div>
+
+
+        <!-- RESULTADO -->
+
+        <section
+            id="resultado"
+            class="resultado oculto">
+
+            <div class="resultado-icono">
+                🏆
+            </div>
+
+            <h2>
+                ¡Juego terminado!
+            </h2>
+
+            <p id="mensajeFinal"></p>
+
+
+            <div class="resultados-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong>Puntos</strong>
+                    <b id="puntosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong>Aciertos</strong>
+                    <b id="aciertosFinal">0</b>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong>Mejor combo</strong>
+                    <b id="comboFinal">0</b>
+                </div>
+
+            </div>
+
+
+            <div class="botones-final">
+
+                <button
+                    onclick="reiniciarJuego()"
+                    class="btn-reiniciar">
+
+                    🔄 Jugar nuevamente
+
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="btn-menu">
+
+                    🏠 Volver al menú
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="virtudes.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Los 10 Mandamientos</title>
+
+    <link
+        rel="stylesheet"
+        href="../estilos.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="mandamientos.css"
+    >
+
+</head>
+
+<body>
+<div class="juego">
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+<button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+        <div class="logo">
+            ✝️
+        </div>
+
+        <div>
+
+            <h1>
+                Los 10 Mandamientos
+            </h1>
+
+            <p>
+                ¡Ponlos en el orden correcto! 🧩
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- MARCADORES -->
+
+    <section class="panel-mandamientos">
+
+        <div class="dato-mandamiento">
+
+            <span>⭐</span>
+
+            <strong id="puntos">
+                0
+            </strong>
+
+            <small>
+                Puntos
+            </small>
+
+        </div>
+
+
+        <div class="dato-mandamiento">
+
+            <span>❤️</span>
+
+            <strong id="vidas">
+                3
+            </strong>
+
+            <small>
+                Vidas
+            </small>
+
+        </div>
+
+
+        <div class="dato-mandamiento">
+
+            <span>⏱️</span>
+
+            <strong id="tiempo">
+                90
+            </strong>
+
+            <small>
+                Segundos
+            </small>
+
+        </div>
+
+
+        <div class="dato-mandamiento">
+
+            <span>🎯</span>
+
+            <strong id="correctos">
+                0/10
+            </strong>
+
+            <small>
+                Correctos
+            </small>
+
+        </div>
+
+    </section>
+
+
+    <!-- JUEGO -->
+
+    <main class="zona-mandamientos">
+
+        <div class="instrucciones">
+
+            <h2>
+                🧩 ¡Ordena los Mandamientos!
+            </h2>
+
+            <p>
+                Arrastra cada tarjeta para colocar
+                los Diez Mandamientos en su orden correcto.
+            </p>
+
+            <p class="ayuda">
+                💡 Mantén presionada una tarjeta
+                y muévela hasta su posición.
+            </p>
+
+        </div>
+
+
+        <!-- LISTA -->
+
+        <div
+            id="listaMandamientos"
+            class="lista-mandamientos"
+        ></div>
+
+
+        <!-- MENSAJE -->
+
+        <div
+            id="mensaje"
+            class="mensaje-mandamientos"
+        >
+            ¡Tú puedes! 💪
+        </div>
+
+
+        <!-- BOTONES -->
+
+        <div class="controles">
+
+            <button
+                onclick="comprobarOrden()"
+                class="boton-comprobar"
+            >
+                ✅ Comprobar
+            </button>
+
+
+            <button
+                onclick="reiniciarJuego()"
+                class="boton-mezclar"
+            >
+                🔀 Mezclar
+            </button>
+
+
+            <button
+                onclick="volverMenu()"
+                class="boton-menu"
+            >
+                🏠 Menú
+            </button>
+
+        </div>
+
+
+        <!-- RESULTADO -->
+
+        <section
+            id="resultado"
+            class="resultado-mandamientos oculto"
+        >
+
+            <div class="trofeo">
+                🏆
+            </div>
+
+            <h2>
+                ¡Juego terminado!
+            </h2>
+
+            <p id="mensajeFinal"></p>
+
+
+            <div class="resultado-datos">
+
+                <div>
+
+                    ⭐
+
+                    <strong id="puntosFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Puntos
+                    </small>
+
+                </div>
+
+
+                <div>
+
+                    🎯
+
+                    <strong id="correctosFinal">
+                        0
+                    </strong>
+
+                    <small>
+                        Correctos
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="botones-finales">
+
+                <button
+                    onclick="reiniciarJuego()"
+                    class="boton-principal"
+                >
+                    🔄 Jugar nuevamente
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="boton-secundario"
+                >
+                    🏠 Menú principal
+                </button>
+
+            </div>
+
+        </section>
+</div>
+
+    </main>
+
+    <script src="../progreso.js"></script>
+    <script src="mandamientos.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,379 @@
+body {
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f0eaff,
+            #ffffff,
+            #fff4dc
+        );
+
+}
+
+
+/* =========================
+   MARCADORES
+========================= */
+
+.panel-memoria {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    padding: 20px;
+
+}
+
+
+.dato-memoria {
+
+    width: 140px;
+
+    padding: 12px;
+
+    background: white;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.12);
+
+}
+
+
+.dato-memoria span {
+
+    font-size: 25px;
+
+}
+
+
+.dato-memoria strong {
+
+    display: block;
+
+    font-size: 23px;
+
+    color: #4b2aad;
+
+}
+
+
+.dato-memoria small {
+
+    color: #777;
+
+}
+
+
+/* =========================
+   ZONA DEL JUEGO
+========================= */
+
+.zona-memoria {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+
+/* =========================
+   TABLERO
+========================= */
+
+.tablero {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+
+/* =========================
+   CARTAS
+========================= */
+
+.carta {
+
+    height: 140px;
+
+    perspective: 1000px;
+
+    cursor: pointer;
+
+}
+
+
+.carta-interior {
+
+    width: 100%;
+
+    height: 100%;
+
+    position: relative;
+
+    transition:
+        transform 0.6s;
+
+    transform-style: preserve-3d;
+
+}
+
+
+.carta.volteada
+.carta-interior {
+
+    transform:
+        rotateY(180deg);
+
+}
+
+
+.carta-frente,
+.carta-detras {
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    backface-visibility: hidden;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+}
+
+
+/* PARTE TRASERA */
+
+.carta-detras {
+
+    background:
+        linear-gradient(
+            135deg,
+            #5b36c9,
+            #8c6be5
+        );
+
+    color: white;
+
+    font-size: 50px;
+
+    box-shadow:
+        0 7px 15px rgba(0,0,0,0.2);
+
+}
+
+
+/* PARTE DELANTERA */
+
+.carta-frente {
+
+    background: white;
+
+    transform:
+        rotateY(180deg);
+
+    box-shadow:
+        0 7px 15px rgba(0,0,0,0.15);
+
+    padding: 10px;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    color: #352080;
+
+}
+
+
+/* CARTA ENCONTRADA */
+
+.carta.encontrada
+.carta-frente {
+
+    background: #dcffdc;
+
+    border: 3px solid #2ca52c;
+
+}
+
+
+/* =========================
+   MENSAJE
+========================= */
+
+.mensaje-memoria {
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin: 25px;
+
+    color: #4b2aad;
+
+}
+
+
+/* =========================
+   RESULTADO
+========================= */
+
+.resultado-memoria {
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+.oculto {
+
+    display: none;
+
+}
+
+
+.trofeo {
+
+    font-size: 80px;
+
+}
+
+
+.resultado-memoria h2 {
+
+    color: #4b2aad;
+
+    font-size: 32px;
+
+}
+
+
+.resultado-memoria-datos {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin: 30px 0;
+
+}
+
+
+.resultado-memoria-datos div {
+
+    width: 130px;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    background: #f4f4f4;
+
+    font-size: 25px;
+
+}
+
+
+.resultado-memoria-datos strong {
+
+    display: block;
+
+    color: #4b2aad;
+
+}
+
+
+.resultado-memoria-datos small {
+
+    font-size: 13px;
+
+    color: #666;
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 650px) {
+
+    .tablero {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 10px;
+
+    }
+
+
+    .carta {
+
+        height: 110px;
+
+    }
+
+
+    .carta-frente {
+
+        font-size: 13px;
+
+    }
+
+
+    .carta-detras {
+
+        font-size: 35px;
+
+    }
+
+}

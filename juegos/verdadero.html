@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verdadero o Falso</title>
+
+    <link rel="stylesheet" href="verdadero.css">
+</head>
+
+<body>
+
+    <div class="juego">
+
+        <!-- ENCABEZADO -->
+
+        <header class="encabezado">
+
+            <button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+
+            <div class="icono-principal">
+                ⚖️
+            </div>
+
+            <h1>Verdadero o Falso</h1>
+
+            <p>
+                ¡Pon a prueba todo lo que aprendiste en catequesis!
+            </p>
+
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong id="puntos">0</strong>
+                <small>Puntos</small>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong id="vidas">3</strong>
+                <small>Vidas</small>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong id="racha">0</strong>
+                <small>Racha</small>
+            </div>
+
+            <div class="estadistica">
+                <span>🏆</span>
+                <strong id="nivel">1</strong>
+                <small>Nivel</small>
+            </div>
+
+        </section>
+
+
+        <!-- TIEMPO -->
+
+        <div class="zona-tiempo">
+
+            <span>⏱️ Tiempo</span>
+
+            <strong id="tiempo">10</strong>
+
+        </div>
+
+        <div class="barra-tiempo">
+            <div id="barraTiempo"></div>
+        </div>
+
+
+        <!-- PROGRESO -->
+
+        <div class="progreso">
+
+            <span id="numeroPregunta">
+                Pregunta 1
+            </span>
+
+            <div class="barra-progreso">
+                <div id="barraProgreso"></div>
+            </div>
+
+            <span id="totalPreguntas">
+                / 15
+            </span>
+
+        </div>
+
+
+        <!-- TARJETA DE PREGUNTA -->
+
+        <main id="zonaJuego" class="tarjeta">
+
+            <div id="categoria" class="categoria">
+                📖 Biblia
+            </div>
+
+            <div class="numero">
+                ❓
+            </div>
+
+            <h2 id="pregunta">
+                Preparando pregunta...
+            </h2>
+
+
+            <!-- BOTONES -->
+
+            <div class="botones">
+
+                <button
+                    id="btnVerdadero"
+                    class="btn-respuesta verdadero"
+                    onclick="responder(true)"
+                >
+                    <span>✅</span>
+                    VERDADERO
+                </button>
+
+
+                <button
+                    id="btnFalso"
+                    class="btn-respuesta falso"
+                    onclick="responder(false)"
+                >
+                    <span>❌</span>
+                    FALSO
+                </button>
+
+            </div>
+
+
+            <div id="mensaje" class="mensaje"></div>
+
+        </main>
+
+
+        <!-- RESULTADO -->
+
+        <section id="resultado" class="resultado oculto">
+
+            <div class="trofeo">
+                🏆
+            </div>
+
+            <h2>¡Juego terminado!</h2>
+
+            <p id="mensajeFinal"></p>
+
+
+            <div class="resultado-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong id="puntosFinal">0</strong>
+                    <small>Puntos</small>
+                </div>
+
+                <div>
+                    <span>✅</span>
+                    <strong id="correctasFinal">0</strong>
+                    <small>Correctas</small>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong id="rachaFinal">0</strong>
+                    <small>Mejor racha</small>
+                </div>
+
+            </div>
+
+
+            <div class="botones-finales">
+
+                <button
+                    class="btn-reintentar"
+                    onclick="reiniciarJuego()"
+                >
+                    🔄 Jugar otra vez
+                </button>
+
+                <button
+                    class="btn-menu-final"
+                    onclick="volverMenu()"
+                >
+                    🏠 Menú principal
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="verdadero.js"></script>
+
+</body>
+</html>

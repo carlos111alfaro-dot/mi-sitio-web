@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Juegos de Catequesis</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <div class="logo">
+            ✝️
+        </div>
+
+        <div>
+            <h1>Juegos de Catequesis</h1>
+            <p>¡Aprende, juega y diviértete! 🎮</p>
+        </div>
+        <button class="btn-reiniciar" onclick="reiniciarProgreso()">
+    🔄 Reiniciar progreso
+</button>
+
+    </header>
+
+
+    <!-- INFORMACIÓN DEL JUGADOR -->
+
+    <section class="jugador">
+
+        <div class="dato">
+            <span>⭐</span>
+            <strong id="puntos">0</strong>
+            <small>Puntos</small>
+        </div>
+
+        <div class="dato">
+            <span>❤️</span>
+            <strong id="vidas">3</strong>
+            <small>Vidas</small>
+        </div>
+
+        <div class="dato">
+            <span>🏆</span>
+            <strong id="nivel">1</strong>
+            <small>Nivel</small>
+        </div>
+
+    </section>
+
+
+    <!-- MENÚ -->
+
+    <main>
+
+        <h2>🎮 Elige tu juego</h2>
+
+        <div class="contenedor-juegos">
+
+
+            <!-- BIBLIA -->
+
+            <button class="tarjeta" onclick="abrirJuego('biblia')">
+
+                <div class="icono">
+                    📖
+                </div>
+
+                <h3>Reto de la Biblia</h3>
+
+                <p>
+                    Demuestra cuánto sabes de la Biblia.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- MANDAMIENTOS -->
+
+            <button class="tarjeta" onclick="abrirJuego('mandamientos')">
+
+                <div class="icono">
+                    ✝️
+                </div>
+
+                <h3>Los 10 Mandamientos</h3>
+
+                <p>
+                    Pon a prueba tus conocimientos.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- ESPÍRITU SANTO -->
+
+            <button class="tarjeta" onclick="abrirJuego('espiritu')">
+
+                <div class="icono">
+                    🔥
+                </div>
+
+                <h3>Espíritu Santo</h3>
+
+                <p>
+                    Descubre sus 7 dones.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- SACRAMENTOS -->
+
+            <button class="tarjeta" onclick="abrirJuego('sacramentos')">
+
+                <div class="icono">
+                    ⛪
+                </div>
+
+                <h3>Los Sacramentos</h3>
+
+                <p>
+                    ¿Cuánto sabes sobre ellos?
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- VIRTUDES -->
+
+            <button class="tarjeta" onclick="abrirJuego('virtudes')">
+
+                <div class="icono">
+                    😇
+                </div>
+
+                <h3>Virtudes y Pecados</h3>
+
+                <p>
+                    Aprende a diferenciarlos.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- OBRAS DE MISERICORDIA -->
+
+            <button class="tarjeta" onclick="abrirJuego('misericordia')">
+
+                <div class="icono">
+                    ❤️
+                </div>
+
+                <h3>Obras de Misericordia</h3>
+
+                <p>
+                    ¿Cuánto conoces de ellas?
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- ORACIONES -->
+
+            <button class="tarjeta" onclick="abrirJuego('oraciones')">
+
+                <div class="icono">
+                    🙏
+                </div>
+
+                <h3>Reto de Oraciones</h3>
+
+                <p>
+                    Completa correctamente las oraciones.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- MEMORIA -->
+
+            <button class="tarjeta" onclick="abrirJuego('memoria')">
+
+                <div class="icono">
+                    🧠
+                </div>
+
+                <h3>Juego de Memoria</h3>
+
+                <p>
+                    Encuentra todas las parejas.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- VERDADERO FALSO -->
+
+            <button class="tarjeta" onclick="abrirJuego('verdadero')">
+
+                <div class="icono">
+                    🎯
+                </div>
+
+                <h3>Verdadero o Falso</h3>
+
+                <p>
+                    Responde rápidamente.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- RETO RELÁMPAGO -->
+
+            <button class="tarjeta" onclick="abrirJuego('relampago')">
+
+                <div class="icono">
+                    ⚡
+                </div>
+
+                <h3>Reto Relámpago</h3>
+
+                <p>
+                    Responde antes de que termine el tiempo.
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- ROMPECABEZAS -->
+
+            <button class="tarjeta" onclick="abrirJuego('puzzle')">
+
+                <div class="icono">
+                    🧩
+                </div>
+
+                <h3>Rompecabezas</h3>
+
+                <p>
+                    ¡Arma la imagen!
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+
+            <!-- DESAFÍO FINAL -->
+
+            <button class="tarjeta desafio" onclick="abrirJuego('final')">
+
+                <div class="icono">
+                    🏆
+                </div>
+
+                <h3>Desafío Final</h3>
+
+                <p>
+                    ¡Demuestra todo lo que aprendiste!
+                </p>
+
+                <span class="jugar">
+                    JUGAR ▶
+                </span>
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            ✝️ Juegos de Catequesis • Aprende jugando 🙏
+        </p>
+
+    </footer>
+    
+    <script src="progreso.js"></script>
+    <script src="juego.js"></script>
+
+</body>
+</html>

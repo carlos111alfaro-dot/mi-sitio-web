@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Reto de la Biblia</title>
+
+    <link
+        rel="stylesheet"
+        href="../estilos.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="biblia.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="juego">
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+        <button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+
+
+        <div class="logo">
+            📖
+        </div>
+
+        <div>
+
+            <h1>
+                Reto de la Biblia
+            </h1>
+
+            <p>
+                ¡Demuestra cuánto sabes! 🎯
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- INFORMACIÓN DEL JUEGO -->
+
+    <section class="panel-juego">
+
+        <div class="dato-juego">
+
+            <span>⭐</span>
+
+            <strong id="puntos">
+                0
+            </strong>
+
+            <small>
+                Puntos
+            </small>
+
+        </div>
+
+
+        <div class="dato-juego">
+
+            <span>❤️</span>
+
+            <strong id="vidas">
+                3
+            </strong>
+
+            <small>
+                Vidas
+            </small>
+
+        </div>
+
+
+        <div class="dato-juego">
+
+            <span>🔥</span>
+
+            <strong id="racha">
+                0
+            </strong>
+
+            <small>
+                Racha
+            </small>
+
+        </div>
+
+
+        <div class="dato-juego">
+
+            <span>⏱️</span>
+
+            <strong id="tiempo">
+                15
+            </strong>
+
+            <small>
+                Segundos
+            </small>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENEDOR DEL JUEGO -->
+
+    <main class="zona-juego">
+
+        <div
+            id="juego"
+            class="tarjeta-pregunta"
+        >
+
+            <div class="progreso">
+
+                <span id="numeroPregunta">
+                    Pregunta 1
+                </span>
+
+                <span id="totalPreguntas">
+                    de 10
+                </span>
+
+            </div>
+
+
+            <div class="barra">
+
+                <div
+                    id="barraProgreso"
+                    class="barra-progreso"
+                ></div>
+
+            </div>
+
+
+            <div class="emoji-pregunta">
+                📖
+            </div>
+
+
+            <h2 id="pregunta">
+                Cargando pregunta...
+            </h2>
+
+
+            <div
+                id="opciones"
+                class="opciones"
+            ></div>
+
+
+            <div
+                id="mensaje"
+                class="mensaje"
+            ></div>
+
+        </div>
+
+
+        <!-- RESULTADO FINAL -->
+
+        <div
+            id="resultado"
+            class="resultado oculto"
+        >
+
+            <div class="trofeo">
+                🏆
+            </div>
+
+            <h2>
+                ¡Juego terminado!
+            </h2>
+
+            <p id="mensajeFinal"></p>
+
+            <div class="resultado-datos">
+
+                <div>
+                    ⭐
+                    <strong id="puntosFinal">
+                        0
+                    </strong>
+                    <small>
+                        Puntos
+                    </small>
+                </div>
+
+                <div>
+                    ✅
+                    <strong id="correctasFinal">
+                        0
+                    </strong>
+                    <small>
+                        Correctas
+                    </small>
+                </div>
+
+                <div>
+                    ❌
+                    <strong id="incorrectasFinal">
+                        0
+                    </strong>
+                    <small>
+                        Incorrectas
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="botones-finales">
+
+                <button
+                    onclick="reiniciarJuego()"
+                    class="boton-principal"
+                >
+                    🔄 Jugar nuevamente
+                </button>
+
+
+                <button
+                    onclick="volverMenu()"
+                    class="boton-secundario"
+                >
+                    🏠 Volver al menú
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    </div>
+    <script src="../progreso.js"></script>
+    <script src="../juego.js"></script>
+    <script src="biblia.js"></script>
+
+</body>
+
+</html>

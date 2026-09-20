@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reto Relámpago</title>
+
+    <link rel="stylesheet" href="relampago.css">
+</head>
+
+<body>
+
+    <div class="juego">
+
+        <!-- ENCABEZADO -->
+
+        <header class="encabezado">
+
+            <button class="btn-volver" onclick="volverMenu()">
+                ⬅️ Menú
+            </button>
+
+            <div class="rayo">
+                ⚡
+            </div>
+
+            <h1>Reto Relámpago</h1>
+
+            <p>
+                ¡Responde rápido y consigue la mayor cantidad de puntos!
+            </p>
+
+        </header>
+
+
+        <!-- ESTADÍSTICAS -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <span>⭐</span>
+                <strong id="puntos">0</strong>
+                <small>Puntos</small>
+            </div>
+
+            <div class="estadistica">
+                <span>❤️</span>
+                <strong id="vidas">3</strong>
+                <small>Vidas</small>
+            </div>
+
+            <div class="estadistica">
+                <span>🔥</span>
+                <strong id="racha">0</strong>
+                <small>Racha</small>
+            </div>
+
+            <div class="estadistica">
+                <span>✖️</span>
+                <strong id="multiplicador">x1</strong>
+                <small>Multiplicador</small>
+            </div>
+
+        </section>
+
+
+        <!-- TIEMPO -->
+
+        <div class="tiempo-contenedor">
+
+            <span>⚡ Tiempo para responder</span>
+
+            <strong id="tiempo">7</strong>
+
+        </div>
+
+        <div class="barra-tiempo">
+
+            <div id="barraTiempo"></div>
+
+        </div>
+
+
+        <!-- PROGRESO -->
+
+        <div class="progreso">
+
+            <span id="numeroPregunta">
+                Reto 1
+            </span>
+
+            <div class="barra-progreso">
+
+                <div id="barraProgreso"></div>
+
+            </div>
+
+            <span id="totalPreguntas">
+                / 20
+            </span>
+
+        </div>
+
+
+        <!-- JUEGO -->
+
+        <main id="zonaJuego" class="tarjeta">
+
+            <div id="categoria" class="categoria">
+                📖 Biblia
+            </div>
+
+            <div class="icono-pregunta">
+                ⚡
+            </div>
+
+            <h2 id="pregunta">
+                Preparando reto...
+            </h2>
+
+
+            <div id="respuestas" class="respuestas"></div>
+
+
+            <div id="mensaje" class="mensaje"></div>
+
+        </main>
+
+
+        <!-- RESULTADO -->
+
+        <section id="resultado" class="resultado oculto">
+
+            <div class="trofeo">
+                🏆
+            </div>
+
+            <h2>¡Reto Relámpago terminado!</h2>
+
+            <p id="mensajeFinal"></p>
+
+
+            <div class="resultado-datos">
+
+                <div>
+                    <span>⭐</span>
+                    <strong id="puntosFinal">0</strong>
+                    <small>Puntos</small>
+                </div>
+
+                <div>
+                    <span>⚡</span>
+                    <strong id="correctasFinal">0</strong>
+                    <small>Correctas</small>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <strong id="rachaFinal">0</strong>
+                    <small>Mejor racha</small>
+                </div>
+
+            </div>
+
+
+            <div class="botones-finales">
+
+                <button
+                    class="btn-reintentar"
+                    onclick="reiniciarJuego()"
+                >
+                    🔄 Jugar otra vez
+                </button>
+
+                <button
+                    class="btn-menu-final"
+                    onclick="volverMenu()"
+                >
+                    🏠 Menú principal
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../progreso.js"></script>
+    <script src="relampago.js"></script>
+
+</body>
+
+</html>
